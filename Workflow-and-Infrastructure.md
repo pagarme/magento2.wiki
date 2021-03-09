@@ -5,7 +5,7 @@ There are two main workflows on market place integration
 
 * Recipient creation
 
-Our module is triggered every time a customer is authorized as a vendor on [Webkul market place plugin](https://store.webkul.com/magento2-multi-vendor-marketplace.html) and sends a request to our module's api that is responsible for create a recipient on Mundipagg's api.
+Our module is triggered every time a customer is authorized as a vendor on [Webkul market place plugin](https://store.webkul.com/magento2-multi-vendor-marketplace.html) and sends a request to our module's api that is responsible for create a recipient on Pagar.me's api.
 
 
 * Splitting payments

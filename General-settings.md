@@ -12,7 +12,7 @@ Before proceeding to module configuration, make sure to set Customer Configurati
 * _Number of Lines in a Street Address_: Must be **4**.
 * _Show Tax/VAT Number_: Must be **Required**.
 
-This fields are required by Mundipagg API for doing proper transactions. See the example image:
+This fields are required by Pagar.me API for doing proper transactions. See the example image:
 
 ![Customer Configuration Field Number](https://i.imgur.com/T3w1FSm.png)
 ![Customer Configuration VatId](https://i.imgur.com/Br2sORb.png)
@@ -21,9 +21,9 @@ This fields are required by Mundipagg API for doing proper transactions. See the
 ### Module General Settings
 ***
 
-You can access Mundipagg Magento Integration Module settings by clicking on **Mundipagg > Payment Methods** item, scroll down to **Other Payment Methods > Mundipagg** . This is the **General Configuration** screen:
+You can access Pagar.me Magento Integration Module settings by clicking on **Pagar.me > Payment Methods** item, scroll down to **Other Payment Methods > Pagar.me** . This is the **General Configuration** screen:
 
-![General Configuration](https://i.imgur.com/LB8WkIU.png)
+![General Configuration](https://i.imgur.com/EkR4FR0.png)
 
 #### _Module Basic Configuration_ section
 
@@ -36,7 +36,7 @@ You can access Mundipagg Magento Integration Module settings by clicking on **Mu
 * _Public key [production]_: Should be filled with your production public key, with the format **pk_xxxxxxxxxxxxxxxx**.
 * _Public key [test]_: Should be filled with your test public key, with the format **pk_test_xxxxxxxxxxxxxxxx**.
 
-All those keys are provided by Mundipagg.
+All those keys are provided by Pagar.me.
 
 * _Test mode_: enable/disable test mode. In test mode, the test keys will be used to transact. So, if test mode is disabled, the production keys will be used.
 

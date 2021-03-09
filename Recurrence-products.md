@@ -1,14 +1,14 @@
 Configurações de recorrência:
 A primeira coisa que precisa ser feita para utilizar a funcionalidade é a criação de produtos recorrentes com base nos produtos da plataforma e configurá-los.
 
-Em seu painel admin, acesse Mundipagg > Produtos recorrentes:
-![](https://imgur.com/dd8cVfP.png)
+Em seu painel admin, acesse Pagar.me > Produtos recorrentes:
+![](https://i.imgur.com/fmRFwCQ.png)
 
 Após isso, clique em Adicionar novo produto recorrente:
-![](https://imgur.com/gpLZwkQ.png)
+![](https://i.imgur.com/dQaIkxq.png)
 
 E então, você deverá escolher um produto já existente em sua loja pra torná-lo recorrente também:
-![](https://imgur.com/undefined.png)
+![](https://i.imgur.com/muc2AD0.png)
 
 Após isso, basta configurar o seu produto recorrente da forma como entender ser melhor, você poderá:
 
@@ -22,14 +22,14 @@ Tipo de Intervalo (mensal ou anual)
 Preço recorrente (valor que será cobrado a cada ciclo)
 Quantidade de ciclos que a assinatura terá
 
-![](https://imgur.com/1Gc8TtU.png)
+![](https://i.imgur.com/IHDv4Dn.png)
 
 Após isso, seu produto recorrente está criado. Tendo a opção de realizar duas ações:
 
 Editar o produto
 Deletá-lo
 
-![](https://imgur.com/Btlk9BV.png)
+![](https://i.imgur.com/yrDpgpH.png)
 
 Feitas as configurações do produto recorrente, é possível, também, configurar as regras de recorrência de sua loja. No mesmo local de configurações gerais de pagamento, há também a aba de configurações de recorrência.
 
@@ -44,9 +44,9 @@ Em caso de negativa, customizar a mensagem de conflito
 
 ![](https://imgur.com/ra0cerJ.png)
 
-Após todo o passo a passo, seus produtos recorrentes estarão disponíveis para serem comprador. E quando comprados, aparecerão na espaço Mundipagg > Assinaturas:
+Após todo o passo a passo, seus produtos recorrentes estarão disponíveis para serem comprador. E quando comprados, aparecerão na espaço Pagar.me > Assinaturas:
 
-![](https://imgur.com/tOpATCn.png)
+![](https://i.imgur.com/0rYecsY.png)
 
 
 Podendo te dar acesso as faturas relativas a esta assinaturas e a ação de cancelamento da assinatura:
@@ -65,7 +65,7 @@ Listar e cancelar faturas
 Gerar token de autenticação com a nossa API
 Para geração do token e utilizá-lo na autenticação com a nossa API, é necessário utilizar usuário e senha como chaves para geração do token.
 
-A url utilizada será: http://domíniodasualoja/rest/default/V1/mundipagg/recurrence
+A url utilizada será: http://domíniodasualoja/rest/default/V1/pagarme/recurrence
 
 A collection está disponível no link: https://www.getpostman.com/collections/d9b2e96c1d6a04fcfe7d
 Nome: Magento.2.-.Collection.Recorrencia.Mundipagg

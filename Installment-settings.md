@@ -1,7 +1,7 @@
 ***
 ***To protect your store data, we recommend doing the procedures described here in a development environment.***
 ***
-You can access Mundipagg Magento Integration Module settings by clicking on Mundipagg, in left menu of the page Payment Methos. scroll down to Other Payment Methods > Mundipagg > MundiPagg Transaction(Configure) > Credit Card > Installments. This is the Installments screen:
+You can access Pagar.me Magento Integration Module settings by clicking on Pagar.me, in left menu of the page Payment Methos. scroll down to Other Payment Methods > Pagar.me > Pagar.me Transaction(Configure) > Credit Card > Installments. This is the Installments screen:
 
 ![Installment Settings](https://imgur.com/09JmO1A.png)
 

@@ -8,7 +8,7 @@ To pay with the **Credit Card + Boleto**, the process simple. Please follow the 
 
 *Please notice that when you fill this input, the second value input will be filled with the remaining order value. And the same will happen with the first value input, if you fill the second one.*
 
-4. At this point, you can [inform another buyer](https://github.com/mundipagg/magento2/wiki/Multi-buyer) to the boleto.
+4. At this point, you can [inform another buyer](https://github.com/pagarme/magento2-module/wiki/Multi-buyer) to the boleto.
 
 5. Fill the inputs of the credit card data 
 

@@ -1,11 +1,11 @@
 ## Magento 2 Endpoint
 
-Endpoint for webhooks: `rest/default/V1/mundipagg/webhook`
+Endpoint for webhooks: `rest/default/V1/pagarme/webhook`
 
 #### Example:
 Your store url: `https://www.your-store.com`
 
-Full url: `https://www.your-store.com/rest/default/V1/mundipagg/webhook`
+Full url: `https://www.your-store.com/rest/default/V1/pagarme/webhook`
 
 ## Events
 
@@ -26,11 +26,4 @@ The module requires the following events:
 
 ## Creating Webhook for your store
 
-This process is done by the MundiPagg support team (request sending a email to [suporte@mundipagg.com](mailto:suporte@mundipagg.com)) or create via our dashboard.
-
-1. Access [MundiPagg Dashboard](https://dash.mundipagg.com);
-2. Choice your store;
-3. Go to **Notifications** > **Configuration**
-4. Select **+ ADD** for create a new configuration
-5. Set **url** and check required **events**
-6. Click in **save**
+This process is done by the Pagar.me support team (request sending a email to [relacionamento@pagar.me](mailto:relacionamento@pagar.me)) 

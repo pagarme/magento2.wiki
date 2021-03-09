@@ -2,7 +2,7 @@
 ***To protect your store data, we recommend doing the procedures described here in a development environment.***  
 ***
 
-You can access Mundipagg Magento Integration Module settings by clicking on **Mundipagg > Payment Methods** item, scroll down to **Other Payment Methods > Mundipagg > Credit Card**. This is the **Anti-fraud configuration** screen:
+You can access Pagar.me Magento Integration Module settings by clicking on **Pagar.me > Payment Methods** item, scroll down to **Other Payment Methods > Pagar.me > Credit Card**. This is the **Anti-fraud configuration** screen:
 
 ![Antifraud config](https://i.imgur.com/yoNlFFs.png)
 

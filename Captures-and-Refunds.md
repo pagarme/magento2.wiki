@@ -1,4 +1,6 @@
-You can **Capture** or **Refund** charges of an order made with one of the **Mundipagg Magento 2 Module**'s payment methods through it, in a simple way. For **Capture** or **Refund** a charge, the process is pretty much the same: 
+You can **Capture** or **Refund** charges of an order made with one of the 
+**Pagar.me Magento 2 Module**'s payment methods through it, in a simple way. 
+For **Capture** or **Refund** a charge, the process is pretty much the same: 
 
 1. Go to the **Magento Admin Panel Order Screen**, on the **Sales > Orders** item.
 2. Choose an order whose charges you want to Capture or Refund and click in **View** to open the order details screen.

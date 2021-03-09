@@ -1,4 +1,4 @@
-### MundiPagg integration module with Magento 2 wiki!
+### Pagar.me integration module with Magento 2 wiki!
 
 The intelligence of your payment – Solutions focused on increasing your conversion!
 
