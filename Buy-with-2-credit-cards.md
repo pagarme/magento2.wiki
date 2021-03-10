@@ -5,7 +5,7 @@ To pay with the **Two Credit Cards** the process is pretty much the same as payi
 
 
 3. Fill the inputs of the first and second credit card data with the values in each card:
-   > You can [use a a saved credit card](https://github.com/pagarme/magento2-module/wiki/Using-a-saved-credit-card)
+   > You can [use a a saved credit card](https://github.com/pagarme/magento2/wiki/Using-a-saved-credit-card)
 
 *Please notice that when you fill this input, the second value input will be filled with the remaining order value. And the same will happen with the first value input, if you fill the second one.*
 

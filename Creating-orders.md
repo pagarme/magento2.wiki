@@ -12,4 +12,4 @@
 5. Now you can scan the QR Code with your bank app and follow with the order payment
 
 
-**Attention!** The QR Code **expires** as was configured on the [Module's payment settings](https://github.com/pagarme/magento2-module/wiki/Pix-settings)
+**Attention!** The QR Code **expires** as was configured on the [Module's payment settings](https://github.com/pagarme/magento2/wiki/Pix-settings)

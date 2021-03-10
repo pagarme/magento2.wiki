@@ -1,4 +1,4 @@
-When the [Credit card Wallet](https://github.com/pagarme/magento2-module/wiki/Wallet) feature is enabled on your store, your **logged customers** can save a credit card for future orders. To do so, you can guide your customers through the following steps:
+When the [Credit card Wallet](https://github.com/pagarme/magento2/wiki/Wallet) feature is enabled on your store, your **logged customers** can save a credit card for future orders. To do so, you can guide your customers through the following steps:
 
 1. The customer should log into your store and proceed to the checkout screen as normal.
 2. If the customer hadn't saved a credit card yet, they will see a simple credit card form on  checkout. Then, they should fill the inputs normally and mark the **Save this card to future purchases** checkbox, near the CVV input, like the image bellow:

@@ -16,4 +16,4 @@ You can access Pagar.me Magento Integration Module settings by clicking on Pagar
 * _Reject Order Status_: 
 * _Review Order Status_:
 * _Sort Order_:
-* _Enable Saved CreditCards_: Enable/disable customer's credit card wallet. For more information, please refer to [Wallet](https://github.com/pagarme/magento2-module/wiki/Wallet) section, on **Customer Area** section of this wiki.
+* _Enable Saved CreditCards_: Enable/disable customer's credit card wallet. For more information, please refer to [Wallet](https://github.com/pagarme/magento2/wiki/Wallet) section, on **Customer Area** section of this wiki.
