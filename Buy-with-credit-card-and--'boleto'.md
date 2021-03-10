@@ -12,6 +12,6 @@ To pay with the **Credit Card + Boleto**, the process simple. Please follow the 
 
 5. Fill the inputs of the credit card data 
 
-![Filling the credit card form](https://imgur.com/6Elahek.png)
+![Filling the credit card form](https://i.imgur.com/PJGh2W5.png)
 
 6. Continue the checkout normally.

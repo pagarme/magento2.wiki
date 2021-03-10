@@ -7,7 +7,7 @@ When the [Credit card Wallet](https://github.com/pagarme/magento2/wiki/Wallet) f
 
 3. If the customer already have a saved credit card and wants to save a new one, they should select **Fill Data** option from the **Select a Card** select, near the credit card brands on the form. Before that, they should continue filling the inputs, like the step one. See the image bellow:
 
-![Selecting fill data](https://imgur.com/ZS51LxR.png)
+![Selecting fill data](https://i.imgur.com/I92pAE9.png)
 
 4. After that, they can continue the checkout as usual.
 

@@ -9,6 +9,6 @@ To pay with the **Two Credit Cards** the process is pretty much the same as payi
 
 *Please notice that when you fill this input, the second value input will be filled with the remaining order value. And the same will happen with the first value input, if you fill the second one.*
 
-![Filling the first and second credit card form](https://imgur.com/gbpYMYg.png)
+![Filling the first and second credit card form](https://i.imgur.com/SVhtJQN.png)
 
 4. Continue the checkout normally.

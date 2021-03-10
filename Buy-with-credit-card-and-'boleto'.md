@@ -12,7 +12,7 @@ To pay with the **Credit Card + Boleto**, the process simple. Please follow the 
 
 5. Fill the inputs of the credit card data or [use a a saved credit card](https://github.com/pagarme/magento2/wiki/Using-a-saved-credit-card):
 
-![Filling the credit card form](https://imgur.com/mHyw4o9.png)
+![Filling the credit card form](https://i.imgur.com/PJGh2W5.png)
 
 6. You can [save](https://github.com/pagarme/magento2/wiki/Saving-a-credit-card) the credit card, if you are using a new one, or even [inform another buyer](https://github.com/pagarme/magento2/wiki/Multi-buyer) to it.
 
