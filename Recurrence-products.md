@@ -1,4 +1,4 @@
-#Recurrence Configuration
+# Recurrence Configuration
 The first thing to do to use the recurrence function is to create recurrent products
 based on the current platform products and configure them.
 
@@ -58,7 +58,7 @@ cancel a subscription.
 
 ![](https://imgur.com/c4uyhRv.png)
 
-#Interacting via API
+# Interacting via API
 To optimize the task of creation of recurring products and the actions
 related to the subscription as a whole, we provide an API
 so that an integration can be developed to automate these
