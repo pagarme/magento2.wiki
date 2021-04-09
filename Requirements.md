@@ -6,4 +6,4 @@
 ### Dependencies
 
 * `mundipagg/mundiapi`
-* `mundipagg/ecommerce-module-core`
+* `pagarme/ecommerce-module-core`
