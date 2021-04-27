@@ -25,20 +25,20 @@ Update **Magento 2**:
 
 ## Migrating data
 
-List data from **Mundipagg** module:
+#### List data from **Mundipagg** module:
 ```
 php vendor/pagarme/magento2/Setup/MigrateData.php
 ```
 ![List](https://i.imgur.com/Pzi7Ohj.jpg)
 
-Execute data migration to **Pagar.me** module: 
+#### Execute data migration to **Pagar.me** module: 
 ``` 
 php vendor/pagarme/magento2/Setup/MigrateData.php execute 
 ``` 
 ![Execute](https://i.imgur.com/9sCPktz.jpg)
 
 ### Options 
-Migrating groups of tables:
+#### Migrating groups of tables:
 ```
 php vendor/pagarme/magento2/Setup/MigrateData.php execute group=config
 ```
@@ -50,12 +50,11 @@ Parameter "**group**" accepts four inputs:
 - **order:** orders, charges and transactions info
 - **recurrence:** recurrence products, subscriptions and charges
 
-Migrating with limit of rows:
+#### Migrating with limit of rows:
 ```
 php vendor/pagarme/magento2/Setup/MigrateData.php execute limit=10K
 ```
 ![Execute Limit](https://i.imgur.com/u45liOl.png)
-
 
 Parameter "**limit**" accepts numbers as followed examples:
 - **500:** limits to 500 rows
