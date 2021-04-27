@@ -31,11 +31,10 @@ php vendor/pagarme/magento2/Setup/MigrateData.php
 ```
 ![List](https://i.imgur.com/Pzi7Ohj.jpg)
 
-<br/>
-Execute data migration to **Pagar.me** module:
-```
+Execute data migration to **Pagar.me** module: 
+``` 
 php vendor/pagarme/magento2/Setup/MigrateData.php execute 
-```
+``` 
 ![Execute](https://i.imgur.com/9sCPktz.jpg)
 
 ### Options 
