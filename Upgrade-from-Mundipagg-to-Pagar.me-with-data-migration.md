@@ -38,7 +38,7 @@ The table below shows a reference:
 
 Install **Pagar.me** module:
 ```
-composer require pagarme/magento2
+composer require pagarme/pagarme-magento2-module
 ```
  
 Remove **Mundipagg** module:
@@ -61,20 +61,20 @@ Update **Magento 2**:
 
 #### List data from **Mundipagg** module:
 ```
-php vendor/pagarme/magento2/Setup/MigrateData.php
+php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php
 ```
 ![List](https://i.imgur.com/Pzi7Ohj.jpg)
 
 #### Execute data migration to **Pagar.me** module: 
 ``` 
-php vendor/pagarme/magento2/Setup/MigrateData.php execute 
+php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php execute 
 ``` 
 ![Execute](https://i.imgur.com/9sCPktz.jpg)
 
 ### Options 
 #### Migrating groups of tables:
 ```
-php vendor/pagarme/magento2/Setup/MigrateData.php execute group=config
+php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php execute group=config
 ```
 ![Execute Group](https://i.imgur.com/MLDNWZz.png)
 
@@ -86,7 +86,7 @@ Parameter "**group**" accepts four inputs:
 
 #### Migrating with limit of rows:
 ```
-php vendor/pagarme/magento2/Setup/MigrateData.php execute limit=10K
+php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php execute limit=10K
 ```
 ![Execute Limit](https://i.imgur.com/u45liOl.png)
 
