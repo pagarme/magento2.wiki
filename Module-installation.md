@@ -1,4 +1,4 @@
-This module is now available through *Packagist*! You don't need to specify the repository anymore.
+This module is available through *Packagist*!
 
 [https://packagist.org/packages/mundipagg/mundipagg-magento2-module](https://packagist.org/packages/mundipagg/mundipagg-magento2-module)
 
