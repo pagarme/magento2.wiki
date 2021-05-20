@@ -1,6 +1,6 @@
 This module is available through *Packagist*!
 
-[https://packagist.org/packages/mundipagg/mundipagg-magento2-module](https://packagist.org/packages/mundipagg/mundipagg-magento2-module)
+[https://packagist.org/packages/pagarme/pagarme-magento2-module](https://packagist.org/packages/pagarme/pagarme-magento2-module)
 
 Add the following lines into your composer.json 
 ```
