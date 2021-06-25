@@ -21,6 +21,10 @@ After starting the container, it's common to appear error when accessing 127.0.0
 
 `docker exec -it magento2 bash`
 
-`composer require mundipagg/mundipagg-magento2`
+`composer require pagarme/pagarme-magento2-module`
 
-`composer updatephp bin/magento setup:upgradephp bin/magento setup:di:compile`
+```
+composer update
+php bin/magento setup:upgrade
+php bin/magento setup:di:compile
+```
