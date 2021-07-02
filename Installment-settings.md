@@ -3,6 +3,14 @@
 ***
 You can access Pagar.me Magento Integration Module settings by clicking on Pagar.me, in left menu of the page Payment Methos. scroll down to Other Payment Methods > Pagar.me > Payment methods(Configure) > Credit Card > Installments. This is the Installments screen:
 
+### 1) If advanced settings disabled (PSP clients):
+
+
+### 2) If advanced settings enabled (Gateway clients):
+
+
+
+
 ![Installment Settings](https://i.imgur.com/qEKhMkr.png)
 
 #### _Default configuration - Applicable to all brands_ section
@@ -10,7 +18,7 @@ You can access Pagar.me Magento Integration Module settings by clicking on Pagar
 Here you can set general installments configuration. As described in the section name, all the configurations set on it will be applicable to all credit card brands.
 
 * _Default configuration for all brands_: If it is disable, the brand installment settings, with the same settings described here, will be showed on each brand section.
-* _Max number of installments_: Max number of installments (Max size 12 for PSP clients).
+* _Max number of installments_: Max number of installments (Max size 12 for PSP clients. Max size 24 for Gateway clients).
 * _Min installment amount_: Minimum amount that a installment can assume.
 * _Enable Interest_: Enables or disables the interest setting for this type of installment.
 * _Initial interest rate (%)_: Initial interest rate in percent. In this field, you must insert **only numbers**, **without the percent (%) symbol**, and it's decimal separator must be a **dot (.)**, not a comma (,). See the example image bellow:
