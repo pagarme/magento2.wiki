@@ -16,7 +16,7 @@ You can access Pagar.me Magento Integration Module settings by clicking on Pagar
 * _Payment label_: The title of payment method, which will be showed on checkout form.
 * _Soft Descriptor_: The name that will be showed on costumer's credit card (Max size 13).
 * _Payment Action_: Credit card operation type. Can be **Auth only** or **Auth and Capture**.
-* _Payment method order_: **.
+* _Payment method order_: Sets the order in which payment methods will be shown on your checkout page.
 
 
 
@@ -31,5 +31,5 @@ You can access Pagar.me Magento Integration Module settings by clicking on Pagar
 * _Payment label_: The title of payment method, which will be showed on checkout form.
 * _Soft Descriptor_: The name that will be showed on costumer's credit card (Max size 22).
 * _Payment Action_: Credit card operation type. Can be **Auth only** or **Auth and Capture**.
-* _Payment method order_: **.
-* _Enable card wallet_: **.
+* _Payment method order_: Sets the order in which payment methods will be shown on your checkout page.
+* _Enable card wallet_: Enable card saving for your shoppers.
