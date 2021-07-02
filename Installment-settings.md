@@ -44,7 +44,7 @@ So, you will have:
 
 If you disable **Default configuration - Applicable to all brands**, the **installment settings per brand** mode will be enabled, and you will see a screen like this:
 
-![Installment settings per brand](https://i.imgur.com/1DRlD1w.png)
+![Installment settings per brand](https://i.imgur.com/vc9CR8V.png)
 
 The configurations are similar to **Default configuration - Applicable to all brands** section, except for:
 
@@ -77,5 +77,3 @@ Following the settings defined on the last example image, the result will be:
 | 10x| 14%
 | 11x| 16%
 | 12x| 18%
-
-* _Cabal_ brand: will not be accepted.
