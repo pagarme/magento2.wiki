@@ -1,6 +1,9 @@
 ***
 ***To protect your store data, we recommend doing the procedures described here in a development environment.***  
 ***
+***
+***Configurations that only work for Gateway customers, who have a direct contract with an acquirer.***  
+***
 
 You can access Pagar.me Magento Integration Module settings by clicking on **Pagar.me > Payment Methods** item, scroll down to **Other Payment Methods > Pagar.me > Credit Card**. This is the **Anti-fraud configuration** screen:
 
