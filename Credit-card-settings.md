@@ -12,9 +12,9 @@ You can access Pagar.me Magento Integration Module settings by clicking on Pagar
 
 #### _General credit card configuration_ section
 
-* _Enabled_: Enable/disable Credit Card Payment Method.
-* _Title_: The title of payment method, which will be showed on checkout form.
-* _Soft Description Pagar.me_: The name that will be showed on costumer's credit card invoice.
+* _Enable this payment method_: Enable/disable Credit Card Payment Method.
+* _Payment label_: The title of payment method, which will be showed on checkout form.
+* _Soft Descriptor_: The name that will be showed on costumer's credit card.
 * _Payment Action_: Credit card operation type. Can be **Auth only** or **Auth and Capture**.
 * _Payment method order_: **.
 
@@ -27,9 +27,9 @@ You can access Pagar.me Magento Integration Module settings by clicking on Pagar
 
 #### _General credit card configuration_ section
 
-* _Enabled_: Enable/disable Credit Card Payment Method.
-* _Title_: The title of payment method, which will be showed on checkout form.
-* _Soft Description Pagar.me_: The name that will be showed on costumer's credit card invoice.
+* _Enable this payment method_: Enable/disable Credit Card Payment Method.
+* _Payment label_: The title of payment method, which will be showed on checkout form.
+* _Soft Descriptor_: The name that will be showed on costumer's credit card.
 * _Payment Action_: Credit card operation type. Can be **Auth only** or **Auth and Capture**.
 * _Payment method order_: **.
 * _Enable card wallet_: **.
