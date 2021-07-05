@@ -12,7 +12,6 @@
    - [[General settings]]
    - [[Advanced settings]]
    - [[Payment settings]]
-   - [[Failed payments]]
    - [[Anti fraud settings]]
    - [['Boleto' settings]]
    - [[Credit card settings]]
