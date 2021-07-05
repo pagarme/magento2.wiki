@@ -19,6 +19,7 @@
    - [[Installment settings]]
    - [[Pix settings]]
    - [[Customer configuration]]
+   - [[Uninstall hub]]
 
 1. Order management
    - [[Captures and Refunds]]

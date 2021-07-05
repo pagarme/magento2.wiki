@@ -43,6 +43,8 @@ Then all configuration is saved on Magento and the Hub integration is finished.
 
 ![Hub Installed](https://i.imgur.com/EyN9fp6.jpg)
 
+You can also [uninstall the hub integration.](https://github.com/pagarme/magento2/wiki/Uninstall-hub)
+
 ### Address Customer Config
 
 Fill all following fields with your address field configuration
