@@ -12,6 +12,7 @@
 
 1. Module configuration
    - [[General settings]]
+   - [[Advanced settings]]
    - [[Payment settings]]
    - [[Failed payments]]
    - [[Anti fraud settings]]
