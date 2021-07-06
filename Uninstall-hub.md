@@ -40,8 +40,8 @@ query:
     "pagarme_pagarme/global/secret_key",
     "pagarme_pagarme/global/public_key") and scope_id = <SCOPE_ID>;
 
-Change <SCOPE_ID> to the scope id of the desired website, and set the values to those
-pathes to NULL.
+Change <SCOPE_ID> to the scope id of the desired website, and set the **value** for those
+records to NULL.
 
 After that, flush magento 2 cache:
 
