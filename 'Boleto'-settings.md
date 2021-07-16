@@ -1,7 +1,7 @@
 ***
 ***To protect your store data, we recommend doing the procedures described here in a development environment.***  
 ***
-You can access Pagar.me Magento Integration Module settings by clicking on **Pagar.me**, in left menu of the page **Payment Methods**. scroll down to  Other Payment Methods > Pagar.me > Payment methods(Configure) > Billet. This is the **Billet configuration** screen:
+You can access Pagar.me Magento Integration Module settings by clicking on **Pagar.me**, in left menu of the page **Payment Methods**. scroll down to  Other Payment Methods > Pagar.me > Payment methods(Configure) > Boleto. This is the **Boleto configuration** screen:
 
 ### 1) If advanced settings disabled (PSP clients):
 
