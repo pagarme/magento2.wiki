@@ -12,6 +12,6 @@ You can access Pagar.me Magento Integration Module settings by clicking on **Pag
 #### _Anti-fraud configuration_ section
 
 * _Enabled_: Enable/disable anti-fraud.
-* _Minimum value_: Minimum order value to send order data to anti-fraud. This option only appears if antifraud is **Enabled**. The value must be filled **without any currency symbol**, and it's decimal separator must be a **dot** (.), not a comma (,). See the following example:
+* _Minimum amount_: Minimum order value to send order data to anti-fraud. This option only appears if antifraud is **Enabled**. The value must be filled **without any currency symbol**, and it's decimal separator must be a **dot** (.), not a comma (,). See the following example:
 
 ![Minimum value](https://i.imgur.com/EBFdQky.png)
