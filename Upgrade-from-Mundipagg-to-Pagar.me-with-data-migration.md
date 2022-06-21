@@ -61,20 +61,20 @@ Update **Magento 2**:
 
 #### List data from **Mundipagg** module:
 ```
-php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php
+bin/magento pagarme:migrate:list
 ```
 ![List](https://i.imgur.com/Pzi7Ohj.jpg)
 
 #### Execute data migration to **Pagar.me** module: 
 ``` 
-php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php execute 
+bin/magento pagarme:migrate:execute 
 ``` 
 ![Execute](https://i.imgur.com/9sCPktz.jpg)
 
 ### Options 
 #### Migrating groups of tables:
 ```
-php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php execute group=config
+bin/magento pagarme:migrate:execute group=config
 ```
 ![Execute Group](https://i.imgur.com/MLDNWZz.png)
 
@@ -86,7 +86,7 @@ Parameter "**group**" accepts four inputs:
 
 #### Migrating with limit of rows:
 ```
-php vendor/pagarme/pagarme-magento2-module/Setup/MigrateData.php execute limit=10K
+bin/magento pagarme:migrate:execute limit=10K
 ```
 ![Execute Limit](https://i.imgur.com/u45liOl.png)
 
