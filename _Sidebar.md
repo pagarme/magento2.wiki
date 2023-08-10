@@ -56,5 +56,3 @@
    - Configuration
        - [[Recurrence products]]
        - [[Plan products]]
-   - Api
-       - [[Collection]]
